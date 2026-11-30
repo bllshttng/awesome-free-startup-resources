@@ -144,6 +144,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Recite**](httsp://www.recitethis.com/): Turn a quote into a visual masterpiece.
 - [**Meme Generator**](https://memegenerator.net/): The first online meme generator.
 - [**Pablo**](https://pablo.buffer.com/): Design engaging images for your social media posts in under 30 seconds.
+- [**Offline GIF Editor**](https://offlinegifeditor.com/): Free client-side browser GIF, WebP, and APNG editor (trim, crop, resize, compress, text animation, Discord/Slack/Twitch assets) with zero file uploads.
 
 # Email Management
 - [**Contact form 7**](https://wordpress.org/plugins/contact-form-7/): Famous WordPress plugin to collect email addresses.
