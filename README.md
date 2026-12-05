@@ -438,6 +438,8 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Nomad Jobs**](https://nomadjobs.com/): The best remote jobs at the best startups.
 - [**What’s It Like**](https://www.whatsitlikeapp.com/): Helping travelers figure out WHEN to go.
 - [**arbeitnow**](https://arbeitnow.com): Remote jobs board
+- [**Tivrin Global Relocation & Remote Jobs**](https://github.com/Tivrin/global-relocation-and-salary-parity-2026): Open CC-BY-4.0 dataset & CLI comparing purchasing-power salaries, 1BR rent, and taxes across 36 global hubs, paired with verified remote roles on [Tivrin](https://tivrin.com/remote).
+
 
 # Discover Tools & Startups
 - [**Product Hunt**](https://www.producthunt.com/): Curation of the best new products, every day.
