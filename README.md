@@ -63,6 +63,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**WP Hide Post**](https://wordpress.org/plugins/wp-hide-post/): Control the visibility of items on your blog.
 - [**Social Locker**](https://wordpress.org/plugins/social-locker/): Ask visitors “to pay” for your content with a tweet, etc.
 - [**Egg Timer**](https://e.ggtimer.com/): Set a time and bookmark it for repeated use.
+- [**Text Tool Shed Reading Time Calculator**](https://texttoolshed.com/reading-time-calculator/): Estimate reading time for a draft article or speaking time for a script.
 - BlankPage: Writing made simple.
 - Wattpad: The world’s largest community for readers and writers.
 - Known: A single site for the content you create.
