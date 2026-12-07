@@ -133,6 +133,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**ImageOptim**](https://imageoptim.com/): Makes images take up less disk space & load faster.
 - [**Smush.it**](https://wordpress.org/plugins/wp-smushit/): Image optimizer WordPress plugin.
 - [**Optimizeimages**](https://www.optimizeimages.com): Optimize images online with this free tool, compress & convert images in PNG, JPEG, SVG, AVIF, WebP and GIF formats, and even get picture HTML tags for correct implementation.
+- [**Photo Tool Shed Image Compressor**](https://phototoolshed.com/image-compressor/): Compress batches of website images to a target file size or quality. Files are processed on the device.
 
 # Image Editors
 - [**Canva**](https://www.canva.com/): Amazingly simple graphic design for bloggers.
