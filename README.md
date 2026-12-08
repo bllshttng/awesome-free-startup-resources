@@ -232,6 +232,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Web3Canvas**](https://web3canvas.com/): PSD Freebies, HTML Snippets, Inspirations & Tutorials.
 - [**SketchAppResources**](https://www.sketchappsources.com/): Free graphical resources.
 - [**Placeit Freebies**](https://placeit.net/): Freebies delivered right to your Dropbox.
+- [**Mint Free 3D Models**](https://mint.gg/free-3d-models): 8,573+ free CC0 1.0 downloadable GLB 3D models across 38 categories with a public JSON catalog, no signup required.
 
 # Color Pickers
 - [**Material Palette**](https://www.materialpalette.com/): Generate & export your Material Design color palette.
