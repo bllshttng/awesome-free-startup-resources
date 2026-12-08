@@ -427,6 +427,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [Any.do](https://www.any.do/): Get things done with your team.
 - [Asana](https://asana.com/): Teamwork without email.
 - [GoToMeeting](https://www.goto.com/): Online meetings without the hassle.
+- [specgit](https://specgit.com/startups): Real-time collaboration rooms for humans and agents, backed by GitHub. Free plan for solo work, plus Year 1 free and Year 2 50% off Pro for startups (up to 100 seats via partners or 50 direct).
 
 # Digital Nomads and Remote Working
 - [**Founded X Startup Stats**](https://www.foundedx.com/stats): Find the best country to build your startup in.
