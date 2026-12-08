@@ -371,6 +371,7 @@ If you have another additional awesome free resource, please feel free to add it
 
 # Developer & Code Related
 - [Abstract APIs](https://www.abstractapi.com/): Suite of APIs for everyday use cases (email validation, VAT calculation, IP geolocation, and more)
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent): Free keyless docs MCP (`https://imbawallet.com/mcp/docs`) and MIT Ed25519 REST API for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and digital gift cards.
 - [Sentry](https://sentry.io/welcome/): Open-source error tracking & monitoring 
 - [Argonaut](https://argonaut.dev/): Deploy apps and infrastructure on your cloud in minutes. Support for custom and third-party app deployments on Kubernetes and Lambda environments. Free tier allows unlimited apps and deployments for 5 environments and 2 users.
 - [GitHub](http://github.com/): Build software better, together.
