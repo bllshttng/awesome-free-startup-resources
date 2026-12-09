@@ -29,11 +29,13 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Wave**](https://www.waveapps.com): Free & easy accounting, invoicing and more.
 - [**Invoice.to**](https://invoice.to/): Free invoice generator.
 - [**Bonsai**](https://www.hellobonsai.com/): Invoices, online payments, expenses, and more.
+- [**HDS Invoice Generator**](https://hudsondigitalsolutions.com/tools/invoice-generator): Free invoice generator with line items, tax and a PDF download. No sign-up.
 
 # Legal Docs
 - [**Kiss**](https://500.co/kiss/): Free legal docs for startup founders and investor, created by 500 Startups.
 - [**Docracy**](https://www.docracy.com): An open collection of free legal documents.
 - [**Shake**](https://www.shakelaw.com/): Create, sign and send legally binding agreements in seconds. Free for personal use.
+- [**HDS Contract Generator**](https://hudsondigitalsolutions.com/tools/contract-generator): Free Service Agreement, Freelance Contract and NDA templates filled in the browser and downloaded as PDF. Not legal advice.
 
 # Idea Management
 - [**CompanyCraft**](https://www.companycraft.ai): Use AI to generate, analyze, research, and filter startup ideas. Free for most features.
