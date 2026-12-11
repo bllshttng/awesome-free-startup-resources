@@ -34,6 +34,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Kiss**](https://500.co/kiss/): Free legal docs for startup founders and investor, created by 500 Startups.
 - [**Docracy**](https://www.docracy.com): An open collection of free legal documents.
 - [**Shake**](https://www.shakelaw.com/): Create, sign and send legally binding agreements in seconds. Free for personal use.
+- [**LLCformation.cc**](https://llcformation.cc/jan-1-2027-llc-stack): Free primary-source comparison of 2027 US LLC and C-Corp statutory filing fees, annual reports, Jan 1 delayed effective dates, and non-US founder guides (CC BY 4.0 dataset and embeddable 50-state widget).
 
 # Idea Management
 - [**CompanyCraft**](https://www.companycraft.ai): Use AI to generate, analyze, research, and filter startup ideas. Free for most features.
