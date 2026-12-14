@@ -163,6 +163,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Really Good Emails**](https://reallygoodemails.com/) - Superb for designed email inspiration. Welcome emails, sales emails, the whole works.
 - [**Gmass**](https://www.gmass.co) - Send mass emails in Gmail (up to 2000 emails/day). Gmail = way better deliverability than using an email marketing platform. Link it to a spreadsheet to personalize names and phrases for every contact.
 - [**Art of Emails**](https://artofemails.com/) - Tons of actually unique email templates for cold emails, outreach to influencers, sales follow ups, etc.
+- [**Email Validation LLC**](https://email-validation.org/email-checker/) - Free browser checker for one email address at a time before you add it to a mailing list. No account; 5 checks per network per UTC day, plus a shared daily cap.
 
 # Guides and Courses
 - Primer: No-nonsense, jargon-free marketing lessons (by Google).
