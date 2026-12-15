@@ -408,6 +408,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Cold Turkey**](https://getcoldturkey.com/): Windows: temporarily block yourself off of distracting websites.
 
 # Organize & Collaborate
+- [Standup Tools](https://standup.tools/): Run live team standups with a shared speaker queue; names-only meetings are free.
 - [**Trello**](https://trello.com/): Keeps track of everything.
 - [**Evernote**](https://evernote.com/): The workspace for your life’s work.
 - [**Dropbox**](https://www.dropbox.com/): Free space up to 2GB.
