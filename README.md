@@ -390,6 +390,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [Loggly](https://www.loggly.com/): Simplify Log Management Forever. Free for one user.
 - [Getting Real](https://basecamp.com/books/getting-real): The smarter way to build web apps. A free book by 37signals.
 - [Cody](https://codyhouse.co/): A free library of HTML, CSS, JS nuggets.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Free zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 37 stateless clinical and nutrition calculator JSON APIs (WHO Asia-Pacific BMI, TDEE, CKD-EPI 2021 eGFR, HbA1c), and 5 `SKILL.md` agent skills (CC-BY-4.0).
 
 # Background Sounds to Focus
 - [**Noisli**](https://www.noisli.com/): Background noise & color generator.
