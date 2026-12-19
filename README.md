@@ -489,3 +489,4 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Pitcherific**](https://pitcherific.com/): Pitcherific helps you create, train, and improve your pitch.
 - [**Startup Equity Calculator**](https://startupequity.io/): Figure out how much equity to grant new hires in seconds.
 - [**Picatic**](https://www.picatic.com/): Free event registration platform to host events.
+- [**PitchShiftLab**](https://pitchshiftlab.com/): Free browser-local audio pitch, key, 432 Hz, and BPM changer with zero uploads and local WAV/MP3 export.
