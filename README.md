@@ -137,6 +137,7 @@ If you have another additional awesome free resource, please feel free to add it
 # Image Editors
 - [**Canva**](https://www.canva.com/): Amazingly simple graphic design for bloggers.
 - [**Pixlr**](https://apps.pixlr.com/editor/): Pixlr Editor is a robust browser photo editor.
+- [**DrawMini**](https://drawmini.com): Free Paint 11 style drawing app in the browser, no account needed, work saved locally.
 - [**Skitch**](https://evernote.com/skitch/): Get your point across with fewer words.
 - [**Easel.ly**](https://www.easel.ly/): Empowers anyone to create & share powerful visuals.
 - [**Social Image Resizer Tool**](https://www.internetmarketingninjas.com/seo-tools/favicon-generator-crop-images/): Create optimized images for social media.
