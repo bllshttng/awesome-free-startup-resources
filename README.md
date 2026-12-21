@@ -76,6 +76,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Portent**](https://www.portent.com/tools/title-maker): Content idea generator.
 - [**Google Trends**](https://www.google.com/trends/hottrends/visualize?pn=p1): A new way of displaying trending searches.
 - [**Buzzsumo**](https://buzzsumo.com/): Analyze what content performs best for any topic or competitor.
+- [**B2B Influencers**](https://b2binfluencer.marketing/influencers/): Browse creators by topic and see examples of what they publish.
 - [**Hubspot Blog Topic Generator**](https://www.hubspot.com/blog-topic-generator): Custom blog ideas.
 - [**Swayy**](https://www.swayy.co/): Discover the most engaging content. Free for 1 dashboard user.
 - _Others:_
