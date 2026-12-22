@@ -60,6 +60,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Editorial Calendar**](https://wordpress.org/plugins/editorial-calendar/): See all your posts, drag & drop to manage your blog.
 - [**Story Wars**](https://www.storywars.net/): Writing stories together.
 - [**Headline Analyzer**](https://www.aminstitute.com/headline/): Emotional marketing value headline analyzer.
+- [**PostEverywhere**](https://posteverywhere.ai): AI-powered social media scheduler and cross-posting platform for LinkedIn, X, Instagram, TikTok, YouTube, and Threads.
 - [**WP Hide Post**](https://wordpress.org/plugins/wp-hide-post/): Control the visibility of items on your blog.
 - [**Social Locker**](https://wordpress.org/plugins/social-locker/): Ask visitors “to pay” for your content with a tweet, etc.
 - [**Egg Timer**](https://e.ggtimer.com/): Set a time and bookmark it for repeated use.
