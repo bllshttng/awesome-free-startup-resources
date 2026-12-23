@@ -78,6 +78,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Buzzsumo**](https://buzzsumo.com/): Analyze what content performs best for any topic or competitor.
 - [**Hubspot Blog Topic Generator**](https://www.hubspot.com/blog-topic-generator): Custom blog ideas.
 - [**Swayy**](https://www.swayy.co/): Discover the most engaging content. Free for 1 dashboard user.
+- [**RedCopilot**](https://redcopilot.certifiedkarma.com/): Ask an AI chat what is trending on Reddit and what people in a niche discuss. Free plan with a daily limit.
 - _Others:_
   - [**Google+ What’s Hot**](https://plus.google.com/explore)
   - [**Twitter Trending**](https://twitter.com/)
