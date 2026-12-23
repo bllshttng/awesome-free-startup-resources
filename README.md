@@ -156,6 +156,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Mailgun**](https://www.mailgun.com/): The Email Service For Developers. Free 10K emails/month.
 - [**Sendgrid**](https://www.sendgrid.com/): Delivers your transactional and marketing email. Free 12K emails/month (Now owned by Twilio)
 - [**Sendinblue**](https://www.sendinblue.com/): Free 9K emails/month.
+- [**Autotouch AI**](https://www.autotouch.ai): AI-first B2B sales engagement platform with Research Tables, 5-provider verified contact enrichment, multichannel sequences (email, LinkedIn, AI dialer), 2-way Attio/HubSpot sync, and MCP. Free trial with 50 credits + live interactive demo (no credit card required).
 - [**Mailtrack**](https://www.mailtrack.io/): The best free email tracking solution.
 - [**Beefree**](https://beefree.io/): Free Email editor to build responsive design messages.
 - [**Canned Emails**](http://www.cannedemails.com/): A minimal site with prewritten emails.
