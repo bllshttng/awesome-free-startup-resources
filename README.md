@@ -261,6 +261,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**UI Cloud**](https://ui-cloud.com/): The largest user interface design database in the world.
 - [**Moodboard**](https://www.gomoodboard.com/): Build a beautiful moodboard and share the result.
 - [**Crayon**](https://www.crayon.co/): The most comprehensive collection of marketing designs.
+- [**Eyepatch**](https://eyepatchads.com/swipe): Mobile-first daily feed of e-commerce and DTC static Meta ads, 40 fresh ads a day curated by creative strategists. Free to scroll and save ads with notes.
 - [**Land-Book**](https://land-book.com/): Product landing pages gallery.
 - [**Ocean**](https://ocean.ink/): A community of designers sharing feedback.
 - [**Dribbble**](https://dribbble.com/): Show and tell for designers.
