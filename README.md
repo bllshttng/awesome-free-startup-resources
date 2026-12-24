@@ -484,6 +484,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Foundrs**](https://foundrs.com/): Co-founder equity calculator.
 - [**Ad Spend Calculator**](https://ad-spend-calculator.qwilr.com/): Should my startup pay to advertise?
 - [**Calcmatic**](https://calcmatic.app): Free calculators for ecommerce profit, payment processing fees, shipping costs, and personal finance.
+- [**Stripe Fee Calculator**](https://plandalf.com/tools/stripe-fee-calculator): Work out the Stripe fee on a payment, or what to charge to receive a set amount.
 - [**HowMuchToMakeAnApp**](https://howmuchtomakeanapp.com/): Calculate the cost of a mobile application.
 - [**App vs. Website**](https://howmuchtomakeanapp.com/build-a-website-vs-app/): Should you build an app or website?
 - [**Pitcherific**](https://pitcherific.com/): Pitcherific helps you create, train, and improve your pitch.
