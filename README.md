@@ -446,6 +446,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**StartupLi.st**](https://startupli.st/): Find. Follow. Recommend startups.
 - [**Startups List**](https://www.startups-list.com/): Collections of the best startups in different places.
 - [**Erli Bird**](https://erlibird.com/): Where great new products are born.
+- [**CodeTrendy**](https://codetrendy.com/): Browse and submit new startups, dev tools and online products. The free listing needs their badge on your homepage.
 
 # Build Together
 - [**Assembly**](https://assembly.com/discover): Co-create new ideas no matter where they are.
