@@ -34,6 +34,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Kiss**](https://500.co/kiss/): Free legal docs for startup founders and investor, created by 500 Startups.
 - [**Docracy**](https://www.docracy.com): An open collection of free legal documents.
 - [**Shake**](https://www.shakelaw.com/): Create, sign and send legally binding agreements in seconds. Free for personal use.
+- [**ContractMint**](https://contractmint-8b6.pages.dev): Free browser-local generator for freelance Statements of Work, Consulting Agreements, Monthly Retainers, and NDAs with instant vector PDF export and zero uploads.
 
 # Idea Management
 - [**CompanyCraft**](https://www.companycraft.ai): Use AI to generate, analyze, research, and filter startup ideas. Free for most features.
