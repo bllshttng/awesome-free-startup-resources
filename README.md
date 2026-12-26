@@ -489,3 +489,4 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Pitcherific**](https://pitcherific.com/): Pitcherific helps you create, train, and improve your pitch.
 - [**Startup Equity Calculator**](https://startupequity.io/): Figure out how much equity to grant new hires in seconds.
 - [**Picatic**](https://www.picatic.com/): Free event registration platform to host events.
+- [**Chroma Pocket**](https://haidood.github.io/chroma-release/pocket/): Free zero-signup browser beatmaker, drum machine, and 8-track WebAudio groovebox running locally with no uploads, paired with 5 permanently free Win64 and macOS VST3/AU audio plugins ($0) and published SHA-256 checksums.
