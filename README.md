@@ -122,6 +122,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**axe DevTools**](https://www.deque.com/axe/devtools/): Browser extension for accessibility testing by Deque Systems.
 - [**Pa11y**](https://pa11y.org/): Open-source automated accessibility testing tools.
 - [**Lighthouse**](https://developer.chrome.com/docs/lighthouse/): Google's built-in website auditing tool covering accessibility, performance, and SEO.
+- [**Site Access Check**](https://siteaccesscheck.com/en): Free WCAG 2.2 accessibility check of a website, available in English, French, German and Dutch.
 - [**Color Contrast Checker**](https://ratedwithai.com/tools/color-contrast-checker): Free tool to verify text meets WCAG color contrast requirements.
 
 # Image Optimizers
