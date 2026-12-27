@@ -31,6 +31,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Bonsai**](https://www.hellobonsai.com/): Invoices, online payments, expenses, and more.
 
 # Legal Docs
+- [**CapRounds Change Order Generator**](https://caprounds.com/tools/change-order-generator): List extra work and fees for a web project and export a change order as PDF or Markdown.
 - [**Kiss**](https://500.co/kiss/): Free legal docs for startup founders and investor, created by 500 Startups.
 - [**Docracy**](https://www.docracy.com): An open collection of free legal documents.
 - [**Shake**](https://www.shakelaw.com/): Create, sign and send legally binding agreements in seconds. Free for personal use.
