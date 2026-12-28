@@ -179,6 +179,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Spruce**](https://www.tryspruce.com/): Make Twitter ready images in seconds.
 - [**Click To Tweet**](https://coschedule.com/click-to-tweet): Get more shares on your content.
 - [**MyTweetLinks**](https://mytweetlinks.com/): Increases Twitter traffic.
+- [**Sofia Instagram Character Counter**](https://www.sofia-post.com/en/tools/character-counter/instagram): Check caption length including hashtags before posting, without signing in.
 - [**Latergram**](https://www.latergram.me/)** Easily plan & schedule your Instagram posts.WordPress Pin it Button for Images: Add a “Pin It” button.
 - [**SharedCount**](https://www.sharedcount.com/): Track URL shares, likes, tweets, and more.
 - How Many Shares Count: how many shares a URL has across most social networks, all in one place.
