@@ -386,6 +386,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [TinyCert](https://www.tinycert.org/): Free SSL certificates for your startup.
 - [Opbeat](https://github.com/opbeat): The first ops platform for developers. Free for small teams.
 - [Pingdom](https://tools.pingdom.com/): Website monitoring. Free for one website.
+- [**Upwatchly**](https://upwatchly.com/): Monitor up to 20 websites or APIs every 5 minutes and publish one status page for free.
 - [Rollbar](https://rollbar.com/): Full-stack error monitoring for all apps in any language.
 - [Loggly](https://www.loggly.com/): Simplify Log Management Forever. Free for one user.
 - [Getting Real](https://basecamp.com/books/getting-real): The smarter way to build web apps. A free book by 37signals.
