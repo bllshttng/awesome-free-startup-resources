@@ -146,6 +146,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Pablo**](https://pablo.buffer.com/): Design engaging images for your social media posts in under 30 seconds.
 
 # Email Management
+- [**Free Custom Domain Email**](https://freecustomdomain.email/): Hosted inboxes on a domain you own. The limited free public beta includes up to 10 mailboxes, 500 MB of shared storage, webmail, and IMAP/SMTP.
 - [**Contact form 7**](https://wordpress.org/plugins/contact-form-7/): Famous WordPress plugin to collect email addresses.
 - [**Mailchimp**](https://mailchimp.com/): Send 12,000 emails to 2,000 subscribers for free.
 - [**ManyContactsBar**](https://www.manycontacts.com/): Free contact form sits on top of your website.
