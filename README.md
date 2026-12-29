@@ -484,8 +484,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Foundrs**](https://foundrs.com/): Co-founder equity calculator.
 - [**Ad Spend Calculator**](https://ad-spend-calculator.qwilr.com/): Should my startup pay to advertise?
 - [**Calcmatic**](https://calcmatic.app): Free calculators for ecommerce profit, payment processing fees, shipping costs, and personal finance.
-- [**HowMuchToMakeAnApp**](https://howmuchtomakeanapp.com/): Calculate the cost of a mobile application.
-- [**App vs. Website**](https://howmuchtomakeanapp.com/build-a-website-vs-app/): Should you build an app or website?
+- [**App Development Cost Calculator**](https://www.spectivmedia.co/tools/app-cost-calculator): Estimate the hours and cost of a mobile application.
 - [**Pitcherific**](https://pitcherific.com/): Pitcherific helps you create, train, and improve your pitch.
 - [**Startup Equity Calculator**](https://startupequity.io/): Figure out how much equity to grant new hires in seconds.
 - [**Picatic**](https://www.picatic.com/): Free event registration platform to host events.
