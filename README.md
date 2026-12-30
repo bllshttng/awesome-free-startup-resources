@@ -144,6 +144,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Recite**](httsp://www.recitethis.com/): Turn a quote into a visual masterpiece.
 - [**Meme Generator**](https://memegenerator.net/): The first online meme generator.
 - [**Pablo**](https://pablo.buffer.com/): Design engaging images for your social media posts in under 30 seconds.
+- [**LobbyClip Photo Layout**](https://www.lobbyclip.com/): Combine two photos and export a PNG layout for free without an account; separate AI video generation is paid.
 
 # Email Management
 - [**Contact form 7**](https://wordpress.org/plugins/contact-form-7/): Famous WordPress plugin to collect email addresses.
