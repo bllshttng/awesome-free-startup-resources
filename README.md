@@ -232,6 +232,7 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Web3Canvas**](https://web3canvas.com/): PSD Freebies, HTML Snippets, Inspirations & Tutorials.
 - [**SketchAppResources**](https://www.sketchappsources.com/): Free graphical resources.
 - [**Placeit Freebies**](https://placeit.net/): Freebies delivered right to your Dropbox.
+- [**Sora Toolbox**](https://sora-toolbox.net/): Free 6-language library of 2,000 editable ecommerce product photography and 15-second video storyboard prompts plus a 345-tool AI directory (no sign-up required).
 
 # Color Pickers
 - [**Material Palette**](https://www.materialpalette.com/): Generate & export your Material Design color palette.
