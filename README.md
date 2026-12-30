@@ -368,6 +368,8 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Copy Paste Character**](https://copypastecharacter.com/): Click to copy.
 - [**Window Resizer**](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh/details?hl=en): See how it looks on various screen resolutions.
 - [**Tshirt designs**](https://www.tshirtdesigns.com/mockups): You can upload your own mockups files or choose one from our directory, and adap any design to the mockup builder to create realistic and ready to use mockups for your POD business.
+- [**Amazon EU/UK VAT Invoice Auditor**](https://amazon-vat.metamirror.club/): Free Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg)) & zero-dependency [FY2026 UK PVA/IOSS €150/VIES CLI](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4) for batch VAT invoice auditing, UK PVA/C79 duplicate & Customs Duty stripping, EU IOSS €150 breach checks, and B2B VIES proof reconciliation.
+- [**Coupang VAT & Purchase Excel Reconciler**](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb): Free Chrome extension & [KR 2026H2 Zero-Rate Export / Non-Deductible Input VAT CLI](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2) for Coupang order Excel export, `영세율첨부서류` export attachment checks, and `매입세액불공제` input-VAT stripping.
 
 # Developer & Code Related
 - [Abstract APIs](https://www.abstractapi.com/): Suite of APIs for everyday use cases (email validation, VAT calculation, IP geolocation, and more)
