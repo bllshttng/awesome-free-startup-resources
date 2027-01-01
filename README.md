@@ -202,6 +202,8 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Free Survey Creator**](https://freesurveycreator.com/): Create a survey. Get user feedback for free.
 - [**Batch**](https://batch.com/): The first-ever 100% free engagement platform for mobile apps. A fully fledged mobile engagement platform to execute CRM tactics over iOS, Android, and mobile websites.
 - [**Helprace**](https://helprace.com/): Customer service tool. Free for up to 3 agents for small support teams.
+- [**ChatPine**](https://chatpine.com/): Answer website questions from help pages and hand conversations to a person. Free for one website and one seat with 100 AI requests per month.
+- [**FormPine**](https://formpine.com/): Draft surveys from a brief and export responses to CSV. The free plan supports five published forms and unlimited responses.
 
 # A/B Tests & Growth Hacking
 - [**Petit Hacks**](https://petithacks.com/): Acquisition, retention, & revenue hacks used by companies.
