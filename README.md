@@ -441,6 +441,7 @@ If you have another additional awesome free resource, please feel free to add it
 
 # Discover Tools & Startups
 - [**Product Hunt**](https://www.producthunt.com/): Curation of the best new products, every day.
+- [**WhiteLabelSaaS**](https://whitelabelsaas.io): Free directory of 90+ white-label SaaS platforms for agencies with wholesale margins, 5-point leak audits, and free vendor listings.
 - [**Angellist**](https://angel.co/): Where the world meets startups.
 - [**Beta List**](https://betalist.com/): Discover and get early access to tomorrow’s startups.
 - [**StartupLi.st**](https://startupli.st/): Find. Follow. Recommend startups.
